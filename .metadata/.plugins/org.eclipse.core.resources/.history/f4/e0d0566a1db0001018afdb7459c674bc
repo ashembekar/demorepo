@@ -1,0 +1,8 @@
+import io.cucumber.java.en.Given;
+
+public class TestCucumber {
+    @Given("I check cucumber")
+    public void checkCucumber() {
+        System.out.println("Cucumber is installed!");
+    }
+}

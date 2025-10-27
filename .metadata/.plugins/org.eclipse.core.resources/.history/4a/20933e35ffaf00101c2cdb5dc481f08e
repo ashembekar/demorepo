@@ -1,0 +1,28 @@
+package SeleniumTests;
+
+import org.openqa.selenium.chrome.*;
+import org.testng.annotations.*;
+
+public class OpenBrowserTest {
+@Test
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.setProperty("java.util.logging.config.file", "logging.properties");
+		
+		System.setProperty("webdriver.chrome.driver","C:\\ChromeDriver\\chromedriver.exe");
+		
+		// Optional: To disable notifications and start in incognito
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--disable-notifications", "--incognito");
+
+		ChromeDriver driver = new ChromeDriver();
+		driver.get("https://www.amazon.com/");
+
+		String title = driver.getTitle();
+		System.out.print(title);
+		
+		driver.quit();
+
+	}}
+
+

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [ParallelBrowserSuite]">
+  <test thread-count="2" parallel="tests" name="FirefoxTest(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="SeleniumTests.OpenBrowserTest">
+        <methods>
+          <include name="openAmazon" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- SeleniumTests.OpenBrowserTest -->
+    </classes>
+  </test> <!-- FirefoxTest(failed) -->
+</suite> <!-- Failed suite [ParallelBrowserSuite] -->

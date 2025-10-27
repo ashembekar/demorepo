@@ -1,0 +1,33 @@
+package testcase;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import Pages.Dashboard;
+import Pages.HomePage;
+import Pages.LoginPage;
+
+ 
+public class Login_TC1 {
+ 
+ public static void main(String[] args) throws InterruptedException {
+ 
+ System.setProperty("webdriver.chrome.driver","C:\\ChromeDriver\\chromedriver.exe");
+ WebDriver driver = new ChromeDriver();
+ driver.get("https://www.amazon.com/");
+ 
+ //Creating object of home page
+ pages.HomePage home = new pages.HomePage(driver);
+ 
+ //Click on Login button
+ home.clickLogin();
+ Thread.sleep(3000);
+ 
+ 
+ //Capture the page heading and print on console
+ System.out.println(driver.getTitle());
+ 
+               //Close browser instance
+               driver.quit();
+ }
+ 
+}

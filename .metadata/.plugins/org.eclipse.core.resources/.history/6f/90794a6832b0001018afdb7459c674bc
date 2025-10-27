@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="CucumberAmazonSuite">
+    <test name="CucumberAmazonTest">
+        <classes>
+            <class name="stepDefinitions.TestRunner"/>
+        </classes>
+    </test>
+</suite>
